@@ -1,0 +1,84 @@
+csig-cbak-covl
+Copyright (c) 2026 Fu-Kai Chuang
+
+This repository is licensed under the MIT License (see LICENSE), except
+third_party/metricganplus/, which is licensed under the Apache License, Version 2.0
+(see third_party/metricganplus/LICENSE), and the two PDFs in paper/ (the paper and
+its supplementary material), which are licensed under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). It includes or adapts the
+third-party code listed below. Model weights, CMGAN's compute_metrics.py, pysepm,
+and the VoiceBank+DEMAND audio are not included.
+
+-------------------------------------------------------------------------------
+MP-SENet
+https://github.com/yxlu-0102/MP-SENet (commit 89932cfe90)
+MIT License, Copyright (c) 2023 Yexin Lu; full text in third_party/mpsenet/LICENSE.
+
+third_party/mpsenet/model.py is adapted from models/model.py, models/transformer.py,
+and utils.py. Changes:
+- only the generator, the STFT helpers, and inference are kept (no discriminator,
+  losses, training, or the conformer variant);
+- nn.MultiheadAttention and the GRU take batch_first arguments (False, as upstream,
+  for the published checkpoints);
+- attention runs with need_weights=False (same output, less memory);
+- the checkpoint is read with torch.load(..., weights_only=True);
+- the Enhancer scales the input to unit RMS and the output back, as the authors'
+  inference.py does, and gives istft the input length.
+
+-------------------------------------------------------------------------------
+CMGAN
+https://github.com/ruizhecao96/CMGAN (commit 39946005d9)
+MIT License, Copyright (c) 2022 Ruizhe Cao:
+
+  MIT License
+
+  Copyright (c) 2022 Ruizhe Cao
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
+
+No CMGAN file is included. scripts/public_models.py loads the model code from the
+user's CMGAN clone (src/models, src/utils.py) and adapts:
+- the forward pass of the time-frequency conformer block (TSCB), which it runs in
+  groups of frequency rows (attention is per row, so the result is the same);
+- the inference steps of src/evaluation.py (unit-RMS input, wrap padding to a
+  multiple of 100 samples, 400-point Hamming STFT with hop 100, power-law
+  compression 0.3);
+- the five fixed reshapes the conformer asks einops for, provided in place of
+  einops.
+patches/compute_metrics_scale.patch is a change to CMGAN's
+src/tools/compute_metrics.py; its context lines come from that file (MIT, above).
+
+-------------------------------------------------------------------------------
+MetricGAN+ (SpeechBrain)
+https://huggingface.co/speechbrain/metricgan-plus-voicebank (revision a196ce26b3;
+model card license: apache-2.0), part of SpeechBrain,
+https://github.com/speechbrain/speechbrain, Apache License, Version 2.0.
+
+No SpeechBrain file is included. third_party/metricganplus/model.py, licensed under
+the Apache License, Version 2.0 (full text in third_party/metricganplus/LICENSE),
+rewrites in plain PyTorch the generator described by the model's hyperparams.yaml
+(SpeechBrain's EnhancementGenerator, with its parameter names, so enhance_model.ckpt
+loads) and the steps of SpeechBrain's SpectralMaskEnhancement interface; it is used
+by scripts/public_models.py. Changes (Apache License 2.0, Section 4(b)):
+- the STFT and inverse STFT use torch.stft and torch.istft directly (512-point
+  Hamming window, hop 256), with log1p magnitude features and the noisy phase;
+- two inference modes: "metricgan+" floors the mask at 0.05 and does not normalize
+  the output, as SpeechBrain's training recipe evaluates the model; and
+  "metricgan+_peaknorm" uses no floor and normalizes the output peak to 1, as the
+  public interface returns it.

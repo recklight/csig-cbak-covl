@@ -1,0 +1,54 @@
+repo,fork,commit,files,blobs,kind
+12138tony1111/ravdess_avfusion,False,e94ec46d47,external/audio_ser_speechbrain/speechbrain-develop-main/recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+Abishek7952/Text-to-Speech-with-Attention-Mechanism,False,89f372617c,speechbrain/recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+alibabasglab/D2Former,False,173e3e18a0,tools/compute_metrics_norm.py,659b927f0f,other
+Alphawarheads/Watermark_Spoofing,False,2a041fd183,data_generation/The-A-Files-master/TAF/metrics/speech_quality/composite/CompositeSpeechEnhancementMetric.py,f42495196b,other
+arfaamr/speechbrain,False,a93a8dbf7b,recipes/DNS/enhancement/composite_eval.py,68353caf51,SpeechBrain composite_eval.py or a copy
+Aries0x/buildathon,False,be41caef31,venv/Lib/site-packages/recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+BlueSkyForever/speechbrain,False,d71a7e0187,recipes/DNS/enhancement/composite_eval.py,68353caf51,SpeechBrain composite_eval.py or a copy
+damagecold/speech,False,3d66a82b9c,recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+Darshan7575/speechbrain,False,c87d59021b,recipes/DNS/enhancement/composite_eval.py,68353caf51,SpeechBrain composite_eval.py or a copy
+deepnetni/base,False,aed6560c30,utils/composite_metrics.py,7e1504191a,other
+dennisheraldi/IF4071-Tubes-ASR,False,731a3fe26a,recipes/DNS/enhancement/composite_eval.py,68353caf51,SpeechBrain composite_eval.py or a copy
+dimuthuanuraj/speechbrain_sl,False,fd6578911b,recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+eyeoverthink/Fraymus-Core-System,False,88264f5d86,Asset-Manager/speechbrain-develop/recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+eyeoverthink/Fraymus_Benchmarks_Applications,False,e4f538b74e,Asset-Manager/speechbrain-develop/recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+eyeoverthink/Fraymus_Genesis_AGI,False,60b413a576,Asset-Manager/speechbrain-develop/recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+eyeoverthink/Fraymus_Knowledge_Memory,False,10337b8f40,Asset-Manager/speechbrain-develop/recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+eyeoverthink/Fraymus_Living_Systems,False,ccf3c522b5,Asset-Manager/speechbrain-develop/recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+eyeoverthink/Fraymus_Neural_AI,False,10ebfeaed5,Asset-Manager/speechbrain-develop/recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+eyeoverthink/Fraymus_Security,False,05634cefff,Asset-Manager/speechbrain-develop/recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+eyeoverthink/Physics_Demos,False,2e72ef5ee2,Asset-Manager/speechbrain-develop/recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+eyeoverthink/Pre-Fraymus,False,8955b1d3d9,Asset-Manager/speechbrain-develop/recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+genius-0963/Real-Time-Speetch-Saparation-Model-Toolkit,False,4845cd07e6,recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+hahmadraza/sepformer-48k,False,8eaef141ad,recipes/DNS/enhancement/composite_eval.py,68353caf51,SpeechBrain composite_eval.py or a copy
+hahmadraza/speechbrain_48k,False,91d599e264,recipes/DNS/enhancement/composite_eval.py,68353caf51,SpeechBrain composite_eval.py or a copy
+HarithaMihimal/spbrain,False,21fb8d98cf,recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+Hcupcdown/Few_shot,False,4f2699da0a,src/utils/metric.py,68797b2449,other
+Hcupcdown/MossFormer,False,65e4a3d094,src/utils/metric.py,a0d7295cdd,other
+Hcupcdown/RadarSpeechSep,False,13f251c4fd,src/utils/metric.py,68797b2449,other
+huseyin-karaca/speechbrain,False,c0c9401d25,recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+In2Dialog/speechbrain,False,c64f254458,recipes/DNS/enhancement/composite_eval.py,68353caf51,SpeechBrain composite_eval.py or a copy
+JovienneShen/accent_recognition,False,6bb1d0efff,speechbrain/recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+khfs/DuplexMamba,False,6dcc0e6c3f,src/speechbrain/recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+kts707/real-time-audio-denoiser,False,efc08c9b69,CNN_model_with_complex_mask/utils.py,753d1f6d97,other
+lidiaabad/EtsiinfTFM-MiniGAN,False,141367da29,demoaudio/metrics_gans.py,7ebfd8a66a,other
+MelodyVAR/queries_pub,False,4cdd00c39b,speech_brain/speechbrain/recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+Mikezz1/sepformer-tse,False,1caca81168,recipes/DNS/enhancement/composite_eval.py,c47774d0a5,SpeechBrain composite_eval.py or a copy
+nilezt/myspeechbrain,False,a73a24b86f,recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+nilezt/speechbrain_develop,False,9ce062fd92,recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+pawel-kaczmarek/The-A-Files,False,3bea343089,src/taf/metrics/speech_quality/composite/CompositeSpeechEnhancementMetric.py,ccca641a77,other
+QuantaAlpha/GitTaskBench,False,df188a7301,code_base/SpeechBrain/recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+setsuna113/test-project1,False,88c431e5fe,recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+SohamChaudhari2004/UnionBankML,False,4981e68d49,app/speechbrain/recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+speechbrain/speechbrain,False,c0241278f9,recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+tao-sun/dpsnn,False,1c162f7673,dpsnn/data/metrics.py,1e49a71e4b,other
+TECH-enfim/speecbrain,False,b887114e79,recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+TheGhoul27/IDL_Project,False,87e0bc2f5d,speechbrain/recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+thiagocfaria/JAVIS-DAVI,False,c16358bf0b,jarvis/REPOSITORIOS_CLONAR/speechbrain/recipes/DNS/enhancement/composite_eval.py,7f90fd0f2e,SpeechBrain composite_eval.py or a copy
+ussenuk/my_phd_fusion,False,d102eebf16,recipes/DNS/enhancement/composite_eval.py,68353caf51,SpeechBrain composite_eval.py or a copy
+Vally16768/ULP-SE-aTENNuate,False,7c252f8109,metrics/composite.py,ce17a39905,other
+wavlab-speech/versa,False,be9287872c,versa/utterance_metrics/pysepm.py,269c895331,pysepm or a port
+winddori2002/MANNER,False,4890c9d214,src/metric.py,6b26cda6b2,other
+Yorch233/RSB,False,c5499c39d8,RSB/metrics/composite_metric.py,4272d460b2,other
+yusufserhatozkan/icecs2026-scnn-stm32,False,468cd9b592,dpsnn/data/metrics.py,1e49a71e4b,other

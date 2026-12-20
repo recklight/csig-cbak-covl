@@ -1,0 +1,36 @@
+diff --git a/src/tools/compute_metrics.py b/src/tools/compute_metrics.py
+index 5d50768..4180bfe 100644
+--- a/src/tools/compute_metrics.py
++++ b/src/tools/compute_metrics.py
+@@ -31,6 +31,7 @@ def compute_metrics(cleanFile, enhancedFile, Fs, path):
+         sampling_rate2, data2 = wavfile.read(enhancedFile)
+         if sampling_rate1 != sampling_rate2:
+             raise ValueError("The two files do not match!\n")
++        data1, data2 = _pcm_to_float(data1), _pcm_to_float(data2)
+     else:
+         data1 = cleanFile
+         data2 = enhancedFile
+@@ -188,8 +189,8 @@ def wss(clean_speech, processed_speech, sample_rate):
+     distortion = np.empty(num_frames)
+     for frame_count in range(num_frames):
+         # (1) Get the Frames for the test and reference speech. Multiply by Hanning Window.
+-        clean_frame = clean_speech[start : start + winlength] / 32768
+-        processed_frame = processed_speech[start : start + winlength] / 32768
++        clean_frame = clean_speech[start : start + winlength]
++        processed_frame = processed_speech[start : start + winlength]
+         clean_frame = np.multiply(clean_frame, window)
+         processed_frame = np.multiply(processed_frame, window)
+         # (2) Compute the Power Spectrum of Clean and Processed
+@@ -597,3 +598,12 @@ def taa_corr(x, y):
+     rho = np.trace(np.matmul(xn, np.transpose(yn)))
+ 
+     return rho
++
++
++def _pcm_to_float(x):
++    """Integer PCM to float in [-1, 1); float input is returned unchanged."""
++    if np.issubdtype(x.dtype, np.integer):
++        if x.dtype == np.uint8:
++            return (x.astype(np.float64) - 128) / 128
++        return x.astype(np.float64) / 2 ** (8 * x.dtype.itemsize - 1)
++    return x

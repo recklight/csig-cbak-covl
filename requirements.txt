@@ -1,0 +1,10 @@
+# Tested with Python 3.10.11 and the versions below.
+numpy>=1.24          # tested 2.2.6
+scipy>=1.10          # tested 1.15.3
+pandas>=2.0          # tested 2.3.3
+soundfile>=0.12      # tested 0.14.0
+pesq>=0.0.4          # tested 0.0.4 (ITU-T P.862 reference code; needs a C compiler on some platforms)
+matplotlib>=3.7      # tested 3.10.9; scripts/report.py only
+librosa>=0.10        # tested 0.11.0; scripts/resample_vbd.py only
+pystoi>=0.3          # tested 0.4.1; imported by CMGAN's compute_metrics.py
+torch>=2.0           # tested 2.6.0; scripts/public_models.py only

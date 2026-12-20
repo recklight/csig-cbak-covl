@@ -1,0 +1,9 @@
+== noisy (16-bit files): python scripts/demo_original_port.py --port <CMGAN>/src/tools pcm16/clean pcm16/noisy --csv results/demo_original_noisy.csv
+824 files; means
+          path=1 (int16)  path=0 (float)   float - int16
+PESQ              1.9684          1.9684         +0.0000
+CSIG              3.3388          3.4810         +0.1421
+CBAK              2.4414          2.5532         +0.1118
+COVL              2.6268          2.7383         +0.1115
+SSNR              1.6803          1.6803         -0.0000
+STOI              0.9211          0.9211         +0.0000
